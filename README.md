@@ -1,4 +1,4 @@
-## Bem-vindo ao meu perfil 👋
+# Bem-vindo ao meu perfil 👋
 
 💻 Desenvolvedor de software  
 🎓 Acadêmico de Ciência da Computação (9/10)  
