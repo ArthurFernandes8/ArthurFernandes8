@@ -1,7 +1,7 @@
-# Olá, sou Arthur Fernandes
+## Bem-vindo ao meu perfil 👋
 
-💻 Desenvolvedor de software    
-🎓 Acadêmico de Ciência da Computação  
+💻 Desenvolvedor de software  
+🎓 Acadêmico de Ciência da Computação (9/10)  
 🚀 Aqui é possível ver alguns dos projetos em que participei
 
 
