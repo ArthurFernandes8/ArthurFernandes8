@@ -1,8 +1,8 @@
 # Sobre mim
 
-💻 Desenvolvedor de software  
-🎓 Acadêmico de Ciência da Computação (9/10)  
-🚀 Veja alguns dos meus projetos abaixo!
+💻 Desenvolvedor Fullstack  
+🎓 Acadêmico de Ciência da Computação na UFCG (9/10)  
+🚀 Sinta-se livre para visitar alguns de meus projetos fixados
 
 
 ## 🛠️ Stack
