@@ -2,7 +2,7 @@
 
 💻 Desenvolvedor de software  
 🎓 Acadêmico de Ciência da Computação (9/10)  
-🚀 Aqui é possível ver alguns dos projetos em que participei
+🚀 Veja alguns dos meus projetos abaixo!
 
 
 ## 🛠️ Stack
