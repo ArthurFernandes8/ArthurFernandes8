@@ -1,6 +1,6 @@
 # Sobre mim
 
-💻 Desenvolvedor Full-stack  
+💻 Desenvolvedor Full Stack  
 🎓 Acadêmico de Ciência da Computação na UFCG (9/10)  
 🚀 Sinta-se livre para visitar alguns de meus projetos fixados
 
